@@ -93,8 +93,12 @@ export function SiteHeader() {
           ))}
         </nav>
 
-        {/* Logo */}
-        <Link href="/" className="absolute left-1/2 -translate-x-1/2">
+        {/* Logo - 클릭 시 홈(/)으로 이동, 같은 페이지면 맨 위로 스크롤 */}
+        <Link
+          href="/"
+          className="absolute left-1/2 -translate-x-1/2"
+          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+        >
           <h1 className="text-2xl lg:text-3xl font-light tracking-[0.3em] text-foreground">
             MAISON
           </h1>
